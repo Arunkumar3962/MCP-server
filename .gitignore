@@ -1,0 +1,37 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+.venv/
+venv/
+
+# Environment
+
+.env
+
+# VS Code
+
+.vscode/
+
+# Logs
+
+logs/
+*.log
+
+# Build
+
+build/
+dist/
+
+# Test
+
+.pytest_cache/
+
+# OS
+
+Thumbs.db
+.DS_Store

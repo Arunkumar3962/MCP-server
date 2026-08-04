@@ -1,0 +1,32 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Tests
+tests/
+
+# Documentation
+docs/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# OS Files
+Thumbs.db
+.DS_Store
